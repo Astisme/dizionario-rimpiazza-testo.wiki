@@ -3,7 +3,7 @@ Eccoti alla nostra wiki!
 Qui trovi le pagine di supporto ufficiali per aggiungere il dizionario ai tuoi dispositivi.
 - MacOS: https://support.apple.com/it-it/guide/mac-help/mchl2a7bd795/mac
 - Samsung phone: https://r2.community.samsung.com/t5/Galaxy-S/Tip-Setting-Text-Shortcuts-to-improve-your-Typing-Speed/td-p/2040026
- - questo è il tutorial migliore che abbia trovato
+  - questo è il tutorial migliore che abbia trovato
 
 
 Dispositivi non supportati:
